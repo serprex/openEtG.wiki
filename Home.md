@@ -3,10 +3,12 @@ I'd suggest starting with the server. It's currently less than 100 lines, & has 
 
 ##classes.js
 Classes: Card, Player, Thing, Creature from Thing, Permanent from Thing, Weapon from Permanent, Shield from Permanent, Pillar from Permanent
+
 _NB this only includes their constructors. I left method definitions in etg.js_
 
 ##actives.js
 Big book of bad tricks. Sorted alphabetically except for shield actives because I was lazy, it solely contains a dictionary listing all actives
+
 _NB I left helper functions in etg.js_
 
 ##etg.js
