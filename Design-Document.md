@@ -27,6 +27,8 @@ Provide narrative feel
 
 ### Soundscape
 
+Immerse the user in the world of oEtG
+
 - Menu
   - Calming, allowing for thought
 - Matches
