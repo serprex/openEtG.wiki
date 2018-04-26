@@ -1,0 +1,3 @@
+# openEtG Design Document
+
+## Audio
