@@ -5,6 +5,10 @@ Description
 <!-- markdownlint-disable MD007 -->
 <!-- TOC depthFrom:2 depthTo:3 -->
 
+- [Elevator Pitch](#elevator-pitch)
+- [Game Mechanics](#game-mechanics)
+- [User Experience](#user-experience)
+- [Animation](#animation)
 - [Audio](#audio)
     - [Music](#music)
     - [Soundscape](#soundscape)
@@ -12,6 +16,14 @@ Description
 
 <!-- /TOC -->
 <!-- markdownlint-enable MD007 -->
+
+## Elevator Pitch
+
+## Game Mechanics
+
+## User Experience
+
+## Animation
 
 ## Audio
 
